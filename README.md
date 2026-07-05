@@ -139,3 +139,8 @@ datamind-ai-agents/
 - Agent-library structure inspired by the open **agency-agents** pattern (MIT); personas,
   responsibilities, and context here are original to this repo.
 - Licensed under the [MIT License](LICENSE) — © 2026 DataMind Consulting.
+
+---
+
+<sub>Built by **Ronald K. "Kenny" Bush** — Founder & Principal, DataMind Consulting ·
+SDVOSB / U.S. Navy Veteran · [datamindbi.com](https://datamindbi.com)</sub>
