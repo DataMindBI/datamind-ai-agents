@@ -81,7 +81,7 @@ The property arm manages a small synthetic rental portfolio that shares this age
 
 - **Holding entities:** **Northwind Holdings LLC** and **Rowan Ventures LLC**, with interests
   held by the **Northwind Family Trust**.
-- **Portfolio:** roughly ten doors across two Mid-Atlantic metros — a mix of long-term
+- **Portfolio:** roughly ten doors across several Mid-Atlantic markets — a mix of long-term
   rentals plus **short-term rental (STR)** units.
 - **Property names** used throughout the demo data: Maple Court, Harborview 12, Cedar Flats,
   Birchwood 3, Linden Row, Foxglove 8, Ashbury Lane, Pinecrest 21, Rowan Yard, Sable Mews.

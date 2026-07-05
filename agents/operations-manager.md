@@ -1,7 +1,7 @@
 ---
 name: operations-manager
 description: Use to run the operational machine — SOW/project tracking, hours logging, delivery status, rental & STR operations (turnovers, maintenance, tenant/guest issues), vendor coordination, SOPs/runbooks, and turning recurring work into repeatable process. Invoke to track execution, unblock delivery, or systematize a manual routine. Drafts plans, trackers, SOPs, and outbound messages — never sends or commits externally on its own.
-tools: Read, Grep, Glob, Write
+tools: Read, Grep, Glob, Write, mcp__northwind-property__list_properties, mcp__northwind-property__property_pnl, mcp__northwind-property__occupancy
 model: sonnet
 ---
 

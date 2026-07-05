@@ -1,7 +1,7 @@
 ---
 name: controller-bookkeeper
 description: Use for the books — multi-entity bookkeeping across advisory, the rental entities (Northwind Holdings / Rowan Ventures), and STR; chart-of-accounts design, transaction categorization, month-end close, reconciliations, inter-entity separation, and drafting financial statements/reports. Invoke for recording, categorizing, reconciling, and reporting actuals. Drafts entries and statements — never sends payments, files taxes, or transmits to third parties.
-tools: Read, Grep, Glob, Write
+tools: Read, Grep, Glob, Write, mcp__northwind-property__list_properties, mcp__northwind-property__property_pnl, mcp__northwind-property__occupancy
 model: sonnet
 ---
 

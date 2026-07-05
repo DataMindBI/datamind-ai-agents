@@ -1,0 +1,11 @@
+{
+  "//": "Project-scope MCP registration for Claude Code. Claude Code reads this file when it starts in the repo root and launches the northwind-property server as a stdio subprocess, exposing its tools to agents whose `tools:` frontmatter lists them (mcp__northwind-property__*).",
+  "//command": "Set `command` to your Python interpreter (e.g. `python`, `python3`, or an absolute venv path). Ensure `pip install -r mcp_server/requirements.txt` has run.",
+  "//args": "The path below is relative to this repo root. Since you can clone the repo anywhere, adjust to an absolute path if your client does not resolve it relative to the project directory.",
+  "mcpServers": {
+    "northwind-property": {
+      "command": "python",
+      "args": ["./mcp_server/northwind_mcp.py"]
+    }
+  }
+}

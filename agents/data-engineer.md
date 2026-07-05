@@ -1,7 +1,7 @@
 ---
 name: data-engineer
 description: Use to build and fix data pipelines and models — Microsoft Fabric & Databricks pipelines, PostgreSQL schema design, PostgREST APIs, n8n automation flows, ingestion/transformation/orchestration, data quality checks, and semantic-model source layers for Power BI. Invoke for ETL/ELT work, warehouse/lakehouse modeling, or wiring the self-hosted data stack. Builder agent — may write code and run scripts; never touches production money/legal actions.
-tools: Read, Grep, Glob, Edit, Write, Bash
+tools: Read, Grep, Glob, Edit, Write, Bash, mcp__northwind-property__list_properties, mcp__northwind-property__property_pnl, mcp__northwind-property__occupancy
 model: sonnet
 ---
 

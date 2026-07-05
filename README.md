@@ -7,7 +7,7 @@
 This repository showcases how DataMind Consulting designs AI systems for lean
 operators: a library of role-specialized agents that draft and propose, a router that
 sends each task to the right specialist, and a Model Context Protocol server that
-grounds the agents in real, queryable data — all under a strict **draft-only** doctrine
+grounds the agents in synthetic, queryable data — all under a strict **draft-only** doctrine
 where the humans approve and act.
 
 > **Everything here runs on synthetic data.** The demo universe is a fictional firm,

@@ -76,42 +76,45 @@ Restart the client; the three tools appear and can be called by name.
 
 > **User:** Which property has the best net operating income, and how full was it in March 2024?
 
-The assistant discovers the portfolio, then calls the tools:
+The assistant discovers the portfolio, runs a P&L on each door to find the leader,
+then checks that door's occupancy. Real output from the shipped data:
 
 ```jsonc
-// tool call 1
+// tool call 1 — discover the portfolio
 list_properties()
-// → [{ "property_id": 1, "property_name": "Maple Court", "units": 9,
-//      "city": "West Jacqueline", "state": "KY" }, ... 10 rows ]
+// → [{ "property_id": 1, "property_name": "Maple Court", "units": 24,
+//      "city": "West Jacqueline", "state": "NC" }, ... 10 rows ]
 
-// tool call 2
-property_pnl(property_id=1)
+// tool call 2 — P&L per door; Linden Row (id 5) leads on NOI
+property_pnl(property_id=5)
 // → {
-//     "property_id": 1,
-//     "property_name": "Maple Court",
-//     "revenue": 180455.5,
-//     "expenses": 45780.95,
-//     "noi": 134674.55,
-//     "noi_margin_pct": 74.6
+//     "property_id": 5,
+//     "property_name": "Linden Row",
+//     "revenue": 1115649.93,
+//     "expenses": 485547.06,
+//     "noi": 630102.87,
+//     "noi_margin_pct": 56.5
 //   }
 
-// tool call 3
+// tool call 3 — how full was the portfolio (and Linden Row) that month
 occupancy(month="2024-03")
 // → {
 //     "month": "2024-03",
-//     "portfolio_occupancy_pct": 33.9,
-//     "total_occupied_units": 20,
-//     "total_units": 59,
+//     "portfolio_occupancy_pct": 91.3,
+//     "total_occupied_units": 190,
+//     "total_units": 208,
 //     "by_property": [
-//       { "property_id": 1, "property_name": "Maple Court",
-//         "occupied_units": 4, "total_units": 9, "occupancy_pct": 44.4 },
+//       { "property_id": 5, "property_name": "Linden Row",
+//         "occupied_units": 28, "total_units": 31, "occupancy_pct": 90.3 },
 //       ...
 //     ]
 //   }
 ```
 
-> **Assistant:** Maple Court leads on profitability — $180,455 collected against
-> $45,781 of expenses for **$134,675 NOI (74.6% margin)**. In March 2024 it ran
-> **44.4% occupancy** (4 of 9 units), a touch above the 33.9% portfolio average.
+> **Assistant:** Linden Row leads on profitability — $1,115,650 collected against
+> $485,547 of expenses for **$630,103 NOI (56.5% margin)** over the two-year window.
+> In March 2024 it ran **90.3% occupancy** (28 of 31 units), right in line with the
+> healthy **91.3%** portfolio average.
 
-*All figures above are synthetic, produced by a fixed-seed generator.*
+*All figures above are synthetic, produced by a fixed-seed generator, and match the
+CSVs shipped in `data/` exactly.*
