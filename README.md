@@ -146,4 +146,4 @@ datamind-ai-agents/
 ---
 
 <sub>Built by **Ronald K. "Kenny" Bush** — Founder & Principal, DataMind Consulting ·
-SDVOSB / U.S. Navy Veteran · [datamindbi.com](https://datamindbi.com)</sub>
+U.S. Navy veteran · Virginia SWaM-certified (#845287) · [datamindbi.com](https://datamindbi.com)</sub>
