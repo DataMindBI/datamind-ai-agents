@@ -2,3 +2,8 @@ __pycache__/
 .venv/
 .env
 *.pyc
+
+# Local development tool configuration
+/CLAUDE.md
+/.claude/settings.json
+/.claude/settings.local.json
