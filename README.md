@@ -1,14 +1,8 @@
 # DataMind AI Agents — Multi-Agent Orchestration + MCP
 
-> **A reference design for a governed, multi-agent AI system** — twelve specialized
-> Claude Code subagents, a routing/orchestration layer, and a working **MCP server**
-> that serves live business data to the agents as callable tools.
-
-This repository showcases how DataMind Consulting designs AI systems for lean
-operators: a library of role-specialized agents that draft and propose, a router that
-sends each task to the right specialist, and a Model Context Protocol server that
-grounds the agents in synthetic, queryable data — all under a strict **draft-only** doctrine
-where the humans approve and act.
+This demo routes business questions to 12 specialized agents. A Model Context
+Protocol (MCP) server lets them query a synthetic property dataset at runtime.
+The agents prepare drafts and recommendations for a human to review and act on.
 
 > **Everything here runs on synthetic data.** The demo universe is a fictional firm,
 > **Northwind Property Group**, populated by a fixed-seed generator (`faker`). No real
@@ -36,8 +30,8 @@ flowchart TD
 
 **Flow:** a task is routed (via `router.md` / `INTEGRATION.md`) to the **chief-of-staff**,
 which orchestrates the right specialist(s). Every agent reads the shared
-`NORTHWIND_CONTEXT.md` first. Builder agents reach live data through the **MCP server**,
-which reads a synthetic star-schema dataset. Advisors draft; humans decide.
+`NORTHWIND_CONTEXT.md` first. Builder agents query a synthetic star-schema dataset
+through the **MCP server**. Advisors draft and humans decide.
 
 ---
 
@@ -76,8 +70,16 @@ standard), and [`NORTHWIND_CONTEXT.md`](agents/NORTHWIND_CONTEXT.md) (the shared
 > actions. Sensitive output is tagged 🔴 / 🟡 / 🟢 and account numbers / SSNs / DOBs are
 > masked. See `NORTHWIND_CONTEXT.md §8`.
 
-This governance model is the point: it makes an agent system safe to run against real
-business context without risking an unreviewed action.
+The demo shows how to route work, ground a draft in source data, and place human
+approval before an external action.
+
+## How I use AI in engineering
+
+I use AI to explore implementation options and surface edge cases. I set the
+business rules and acceptance criteria, then review the evidence before release.
+In my [Power BI labor and billing sample](https://github.com/DataMindBI/datamind-powerbi-analytics/pull/5),
+Desktop testing caught a DAX error that static checks missed. The corrected report
+reproduced the expected hours, cost, and billing totals after a clean extraction.
 
 ---
 
@@ -129,6 +131,7 @@ datamind-ai-agents/
 │  ├─ data/                        synthetic CSV star schema
 │  └─ README.md
 ├─ sync-agents.ps1                 copy agent defs → ~/.claude/agents
+├─ CONTRIBUTING.md                 setup and contribution checks
 ├─ LICENSE                         MIT
 └─ README.md
 ```
